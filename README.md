@@ -54,10 +54,3 @@ carpeta que `app.py` antes de ejecutar la app.
    (avión, auto, pájaro, gato, ciervo, perro, rana, caballo, barco, camión).
 4. La app muestra el objeto identificado junto con el porcentaje de
    confianza y la distribución de probabilidades para todas las clases.
-
-## Entregables
-
-- [ ] URL de la aplicación desplegada en Streamlit Cloud.
-- [ ] Código fuente (este repositorio / notebook de Colab).
-- [ ] Esta documentación.
-- [x] Nombre del estudiante incluido en la interfaz de la app (Marcio Rivera).
