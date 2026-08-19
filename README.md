@@ -46,6 +46,13 @@ carpeta que `app.py` antes de ejecutar la app.
 4. Copia la URL pública que Streamlit Cloud genera y entrégala como parte del
    examen.
 
+### 4. Enlaces 
+1. Enlace de Streamlit
+https://clasificador-marcio-rivera.streamlit.app/
+2. Enlace de Github
+https://github.com/marciorivera/clasificador/
+
+   
 ## Cómo funciona
 
 1. El usuario sube una imagen o toma una foto con la cámara.
